@@ -20,6 +20,8 @@ Permissions
 - `activeTab` — used to read the URL of the active tab when the user clicks the "save current tab" button in the popup
 
 Usage
+
+
 <img width="484" height="314" alt="image" src="https://github.com/user-attachments/assets/818b126e-386f-4cdc-8a53-ec9557065115" />
 <img width="1899" height="1014" alt="image" src="https://github.com/user-attachments/assets/ebda6511-892e-4511-9ebc-3daff5d18dca" />
 
